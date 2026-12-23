@@ -1,0 +1,6 @@
+2026-12-23 15:17:03,384 - WARNING - skipping invalid row :{'name': 'Fenet', 'age': 'twenty', 'gpa': '3.90', 'city': 'Adama'} | Reason: invalid literal for int() with base 10: 'twenty'
+2026-12-23 15:17:03,385 - WARNING - skipping invalid row :{'name': 'Feven', 'age': '22', 'gpa': '4.50', 'city': 'Hawassa'} | Reason: GPA 4.5 out of range
+2026-12-23 15:17:03,385 - WARNING - skipping invalid row :{'name': 'Ephi', 'age': '20', 'gpa': '', 'city': 'Bahir Dar'} | Reason: could not convert string to float: ''
+2026-12-23 20:50:53,346 - WARNING - skipping invalid row :{'name': 'Fenet', 'age': 'twenty', 'gpa': '3.90', 'city': 'Adama'} | Reason: invalid literal for int() with base 10: 'twenty'
+2026-12-23 20:50:53,346 - WARNING - skipping invalid row :{'name': 'Feven', 'age': '22', 'gpa': '4.50', 'city': 'Hawassa'} | Reason: GPA 4.5 out of range
+2026-12-23 20:50:53,347 - WARNING - skipping invalid row :{'name': 'Ephi', 'age': '20', 'gpa': '', 'city': 'Bahir Dar'} | Reason: could not convert string to float: ''

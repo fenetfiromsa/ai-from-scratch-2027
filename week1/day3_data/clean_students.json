@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Dawit",
+        "age": 21,
+        "gpa": 3.85,
+        "city": "Addis Ababa"
+    },
+    {
+        "name": "Fiker",
+        "age": 21,
+        "gpa": 3.6,
+        "city": "Addis Ababa"
+    }
+]
