@@ -9,14 +9,14 @@ x = np.random.rand(5, 3)
 w = np.random.rand(2, 3)
 output = x @ w . T
 multi = a @ b
-# print(output)
-# print(output.shape)
-# print(a)
-# print(b)
-# print(multi)
-# print(multi.shape)
-# print(ele)
-# print(dotpro)
+print(output)
+print(output.shape)
+print(a)
+print(b)
+print(multi)
+print(multi.shape)
+print(ele)
+print(dotpro)
 
 def linear_layer(x: np.ndarray, w: np.ndarray, b: np.ndarray) -> np.ndarray:
     return x @ w + b 
