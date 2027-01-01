@@ -1,4 +1,5 @@
 import numpy as np
+#task one 
 data =  np.array([
     [80, 2, 4_500_000],
     [120, 3, 7_200_000],
